@@ -3,9 +3,12 @@
 Image classifier that recognizes the American Sign Language (ASL) alphabet
 from photos of a hand (29 classes: A–Z, space, delete, nothing).
 
+Co-developed with a classmate as a project for CS476 Machine Learning at Adrian College.
+Presented at the 2026 Machine Learning Conference, Eastern Michigan University.
+
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Carlesbaza/asl-alphabet-recognition/blob/main/ASL_Alphabet_Deep_Learning.ipynb)
 
-## What I did
+## What we did
 - Explored the dataset (~87,000 images from Kaggle) and found that many images
   are almost identical video frames.
 - Built a "block split" so near-duplicate images don't leak between the train
